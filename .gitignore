@@ -1,5 +1,6 @@
 .bundle
 *.swp
 .ruby-version
-.env
 spec/sheldon/travis.json
+config.bat
+node_modules
